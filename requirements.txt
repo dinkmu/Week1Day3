@@ -1,0 +1,5 @@
+# Third-party browser automation package used by CricBuzz/cricket-score.py
+playwright
+
+# Install Playwright's Chromium browser separately after pip installation:
+# python -m playwright install chromium
